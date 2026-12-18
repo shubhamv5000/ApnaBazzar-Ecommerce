@@ -22,7 +22,7 @@ app.get('/', (req, res) => {
 
 console.log("Attempting to connect to MongoDB...");
 
-mongoose.connect(process.env.MONGO_URI)
+mongoose.connect(process.env.MONGOURI)
 .then(() => {
     console.log("Apnabazaar MongoDB Connected Successfully! 📁");
 })
